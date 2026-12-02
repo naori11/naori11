@@ -6,15 +6,23 @@
 <!-- 2. Introduction -->
 <div align="center">
 
-`cloud & infrastructure` · `backend apis` · `linux & networking`
+<p align="center">
+  <img src="https://custom-icon-badges.demolab.com/badge/-cloud%20%26%20infrastructure-161b22?style=flat-square&logo=cloud&logoColor=cba6f7" alt="Cloud & Infrastructure" />
+  <img src="https://custom-icon-badges.demolab.com/badge/-backend%20apis-161b22?style=flat-square&logo=server&logoColor=cba6f7" alt="Backend APIs" />
+  <img src="https://custom-icon-badges.demolab.com/badge/-linux%20%26%20networking-161b22?style=flat-square&logo=terminal&logoColor=cba6f7" alt="Linux & Networking" />
+</p>
 
 I build backend services and deploy them to Azure and GCP using Terraform and GitHub Actions. I spend lot of my free time breaking and fixing Linux setups, over-engineering microservices, and tinkering with hardware to learn how things work under the hood!
 
 </div>
 
 <p align="center">
-  <a href="https://www.juvan.tech"><kbd> 🌐 Portfolio · juvan.tech </kbd></a>
-  <a href="mailto:juvanpaulo1@gmail.com"><kbd> 📫 Email Me </kbd></a>
+  <a href="https://www.juvan.tech">
+    <img src="https://custom-icon-badges.demolab.com/badge/Portfolio-juvan.tech-cba6f7?style=for-the-badge&logo=browser&logoColor=cba6f7&labelColor=161b22" alt="Portfolio" />
+  </a>
+  <a href="mailto:juvanpaulo1@gmail.com">
+    <img src="https://img.shields.io/badge/Contact-Email%20Me-161b22?style=for-the-badge&logo=gmail&logoColor=cba6f7&labelColor=161b22" alt="Email Me" />
+  </a>
 </p>
 
 ---
@@ -70,7 +78,6 @@ I build backend services and deploy them to Azure and GCP using Terraform and Gi
 
 <!-- 5. GitHub Stats & Commit Streak -->
 <p align="center">
-  <img height="175" src="https://github-stats-extended.vercel.app/api?username=naori11&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true&rank_icon=github" alt="GitHub Stats" />
-  <img height="175" src="https://streak-stats.demolab.com/?user=naori11&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=naori11&hide_border=true&show_icons=true&include_all_commits=true&rank_icon=github&bg_color=161b22&title_color=cba6f7&icon_color=cba6f7&ring_color=cba6f7&text_color=cdd6f4" alt="GitHub Stats" /><img width="49%" src="https://streak-stats.demolab.com/?user=naori11&hide_border=true&background=161b22&ring=cba6f7&fire=cba6f7&currStreakLabel=cba6f7&currStreakNum=cdd6f4&sideNums=cdd6f4&sideLabels=a6adc8&dates=a6adc8&stroke=30363d" alt="GitHub Streak" />
 </p>
 
