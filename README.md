@@ -1,30 +1,78 @@
-# 💫 About Me:
-**🎓 BSIT Student** | National University - Fairview (2026)
-<br>
-**🏗️ Backend Intern** | GenWATT Energy Solutions
-<br>
-**🛠️ Interests** | DevOps Engineering & Backend Development
-<br>
-**☁️ Certified** | Microsoft Azure Fundamentals (AZ-900)
-<br>
+<!-- 1. Animated Typing Header -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=CBA6F7&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+Juvan+(%40naori11)+%F0%9F%91%8B;Cloud+%26+Infrastructure+Engineer;Backend+APIs%2C+IaC%2C+%26+CI/CD" alt="Typing SVG" />
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/juvan-emanuel-paulo) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:juvanpaulo1@gmail.com) 
+<!-- 2. Introduction -->
+<!-- 2. Introduction -->
+<div align="center">
 
-# 💻 Tech Stack:
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=for-the-badge&logo=pnpm&logoColor=f69220) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=naori11&theme=shades-of-purple&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=naori11&theme=shades-of-purple&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=naori11&theme=shades-of-purple&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+`cloud & infrastructure` · `backend apis` · `linux & networking`
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+I build backend services and deploy them to Azure and GCP using Terraform and GitHub Actions. I spend lot of my free time breaking and fixing Linux setups, over-engineering microservices, and tinkering with hardware to learn how things work under the hood!
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=naori11&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
+
+<p align="center">
+  <a href="https://www.juvan.tech"><kbd> 🌐 Portfolio · juvan.tech </kbd></a>
+  <a href="mailto:juvanpaulo1@gmail.com"><kbd> 📫 Email Me </kbd></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=naori11&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- 3. Tech Stack (skillicons.dev — reliable, zero rate limits) -->
+<h3 align="center">Tech Stack</h3>
+
+<div align="center">
+  <table align="center">
+    <tr>
+      <td width="50%" valign="top">
+        <strong>Cloud &amp; DevOps</strong><br/><br/>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=azure,gcp,terraform,docker,githubactions,nginx,linux&perline=7" alt="Cloud and DevOps Icons" />
+        </a>
+      </td>
+      <td width="50%" valign="top">
+        <strong>Backend &amp; Data</strong><br/><br/>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,mysql,supabase,firebase&perline=6" alt="Backend and Data Icons" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <strong>Languages &amp; Frameworks</strong><br/><br/>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=py,ts,js,nextjs,flutter,dart,bash,php&perline=8" alt="Languages and Frameworks Icons" />
+        </a>
+      </td>
+      <td width="50%" valign="top">
+        <strong>Hardware &amp; IoT</strong><br/><br/>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=arduino,ubuntu,windows&perline=3" alt="Hardware and IoT Icons" />
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+<!-- 4. Featured Builds (from master_profile.yaml) -->
+### Featured Builds
+
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| **[MaaS (Math-as-a-Service)](https://github.com/naori11/MaaS)** | Microservices backend with automated Terraform + CI/CD delivery | `Terraform` `Docker` `Azure` `FastAPI` `Nginx` |
+| **[Code Review Automator](https://github.com/naori11/code-reviewer)** | Async PR review service powered by Google Gemini & PyGithub | `Python` `FastAPI` `Gemini API` `Docker` |
+| **[KidSync](https://github.com/naori11/KidSync)** | Smart student drop-off/pick-up verification across mobile, web & IoT | `Flutter` `Node.js` `Supabase` `ESP32` `RFID` |
+| **[juvan.tech](https://www.juvan.tech/)** | Custom-domain portfolio with automated testing & deployment | `Next.js` `Azure Static Web Apps` `GitHub Actions` |
+
+---
+
+<!-- 5. Commit Streak -->
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com/?user=naori11&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  </a>
+</p>
+
