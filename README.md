@@ -4,7 +4,6 @@
 </p>
 
 <!-- 2. Introduction -->
-<!-- 2. Introduction -->
 <div align="center">
 
 `cloud & infrastructure` · `backend apis` · `linux & networking`
@@ -20,7 +19,7 @@ I build backend services and deploy them to Azure and GCP using Terraform and Gi
 
 ---
 
-<!-- 3. Tech Stack (skillicons.dev — reliable, zero rate limits) -->
+<!-- 3. Tech Stack (skillicons.dev) -->
 <h3 align="center">Tech Stack</h3>
 
 <div align="center">
@@ -57,8 +56,8 @@ I build backend services and deploy them to Azure and GCP using Terraform and Gi
 </div>
 
 ---
-<!-- 4. Featured Builds (from master_profile.yaml) -->
-### Featured Builds
+<!-- 4. Featured Projects -->
+### Featured Projects
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
@@ -69,10 +68,9 @@ I build backend services and deploy them to Azure and GCP using Terraform and Gi
 
 ---
 
-<!-- 5. Commit Streak -->
+<!-- 5. GitHub Stats & Commit Streak -->
 <p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com/?user=naori11&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  </a>
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=naori11&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true&rank_icon=github" alt="GitHub Stats" />
+  <img height="175" src="https://streak-stats.demolab.com/?user=naori11&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
